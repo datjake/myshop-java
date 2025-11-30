@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/JAVA-2024-PTIT/QuanLyCuaHang/src/com/myshop/model/Supplier.java</file>
+            <file>file:/C:/JAVA-2024-PTIT/QuanLyCuaHang/src/com/myshop/model/Product.java</file>
+            <file>file:/C:/JAVA-2024-PTIT/QuanLyCuaHang/src/com/myshop/dao/SupplierDAO.java</file>
+            <file>file:/C:/JAVA-2024-PTIT/QuanLyCuaHang/src/com/myshop/dao/ImportProductDetailDAO.java</file>
+            <file>file:/C:/JAVA-2024-PTIT/QuanLyCuaHang/src/com/myshop/view/AddProductFrm.java</file>
+            <file>file:/C:/JAVA-2024-PTIT/QuanLyCuaHang/src/com/myshop/dao/ImportBillDAO.java</file>
+            <file>file:/C:/JAVA-2024-PTIT/QuanLyCuaHang/src/com/myshop/model/ImportProductDetail.java</file>
+            <file>file:/C:/JAVA-2024-PTIT/QuanLyCuaHang/src/com/myshop/model/ImportBill.java</file>
+            <file>file:/C:/JAVA-2024-PTIT/QuanLyCuaHang/src/com/myshop/dao/ProductDAO.java</file>
+            <file>file:/C:/JAVA-2024-PTIT/QuanLyCuaHang/src/com/myshop/dao/UserDAO.java</file>
+            <file>file:/C:/JAVA-2024-PTIT/QuanLyCuaHang/src/com/myshop/model/User.java</file>
+            <file>file:/C:/JAVA-2024-PTIT/QuanLyCuaHang/src/com/myshop/view/SearchProductByNameFrm.java</file>
+            <file>file:/C:/JAVA-2024-PTIT/QuanLyCuaHang/src/com/myshop/view/ImportProductFrm.java</file>
+            <file>file:/C:/JAVA-2024-PTIT/QuanLyCuaHang/src/com/myshop/view/SearchSupplierByNameFrm.java</file>
+            <file>file:/C:/JAVA-2024-PTIT/QuanLyCuaHang/src/com/myshop/view/ConfirmImportBillFrm.java</file>
+            <file>file:/C:/JAVA-2024-PTIT/QuanLyCuaHang/src/com/myshop/view/AddSupplierFrm.java</file>
+        </group>
+    </open-files>
+</project-private>
